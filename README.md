@@ -51,4 +51,3 @@ Example output:
 
 - Uses Speedtest.net's official CLI library (no API key required)
 - Each test takes 10-30 seconds depending on your connection speed
-- Recommended interval: 5-10 minutes to avoid excessive testing
